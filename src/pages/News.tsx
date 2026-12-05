@@ -28,8 +28,8 @@ const News = () => {
           {syncedAt && (
             <p className="text-xs text-muted-foreground mt-3">
               {language === 'zh'
-                ? `学院/公众号检索上次同步：${syncedAt.slice(0, 10)}（npm run sync-news）`
-                : `College/WeChat search last synced: ${syncedAt.slice(0, 10)} (npm run sync-news)`}
+                ? `学院/公众号检索上次同步：${syncedAt.slice(0, 10)}`
+                : `College/WeChat search last synced: ${syncedAt.slice(0, 10)}`}
             </p>
           )}
         </div>

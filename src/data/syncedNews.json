@@ -1,8 +1,80 @@
 {
-  "updatedAt": "2026-11-24T07:50:00.000Z",
+  "updatedAt": "2026-12-05T07:30:00.000Z",
   "keyword": "卢文芳",
   "note": "学院官网使用 /search/all?keys= 全文检索并核对正文。微信经搜狗检索后解析 mp.weixin.qq.com 原文链接与发布日期（可能风控）。",
   "items": [
+    {
+      "id": "wx-sciadv-college-186-20261202",
+      "title": "海院科研动态（186）| Science Advances：我院研究团队在物理嵌入智能模型研究领域取得新突破",
+      "titleEn": "Research highlight (186): NeuralSWM physics-embedded wave model in Science Advances",
+      "date": "2026-12-02",
+      "link": "https://mp.weixin.qq.com/s/FFDVIso1cosS-n_Eb5S0MQ",
+      "source": "中山大学海洋科学",
+      "sourceEn": "SYSU Marine Sciences (WeChat)",
+      "type": "media",
+      "channel": "wechat",
+      "snippet": "杨光宇与蒋浩宇为共同一作、卢文芳为通讯作者的 NeuralSWM 论文发表于 Science Advances，实现跨海域零样本海浪谱模拟。"
+    },
+    {
+      "id": "wx-sciadv-earthai-20261130",
+      "title": "中山大学研究团队在Science Advances上发表物理嵌入智能模型研究",
+      "titleEn": "SYSU team publishes physics-embedded NeuralSWM in Science Advances (EarthAi)",
+      "date": "2026-11-30",
+      "link": "https://mp.weixin.qq.com/s/qTTbGFBAwRXFLpnL6UFNBQ",
+      "source": "EarthAi",
+      "sourceEn": "EarthAi (WeChat)",
+      "type": "media",
+      "channel": "wechat",
+      "snippet": "报道卢文芳团队 NeuralSWM 在 Science Advances 发表：物理嵌入神经网络海浪建模与跨海域零样本迁移。"
+    },
+    {
+      "id": "wx-sciadv-zhangjiachuan-20261130",
+      "title": "AI For Earth | SA：物理嵌入式神经海浪模型NeuralSWM",
+      "titleEn": "AI For Earth | SA: physics-embedded neural spectral wave model NeuralSWM",
+      "date": "2026-11-30",
+      "link": "https://mp.weixin.qq.com/s/7EpGsnSvJvblw57vxLQr5g",
+      "source": "张嘉川的AI星球",
+      "sourceEn": "Zhang Jiachuan's AI Planet (WeChat)",
+      "type": "media",
+      "channel": "wechat",
+      "snippet": "解读 NeuralSWM：可微传播核心 + StotNet 源汇学习，跨海盆零样本迁移与约 100 倍加速。"
+    },
+    {
+      "id": "wx-sciadv-controlrun-20261129",
+      "title": "物理嵌入式AI海浪模型-NeuralSWM：实现跨海域零样本预报",
+      "titleEn": "Physics-embedded NeuralSWM enables cross-basin zero-shot wave prediction",
+      "date": "2026-11-29",
+      "link": "https://mp.weixin.qq.com/s/OKlrbnL_MmdIUJWZNA9_ww",
+      "source": "ControlRun",
+      "sourceEn": "ControlRun (WeChat)",
+      "type": "media",
+      "channel": "wechat",
+      "snippet": "导读 NeuralSWM（DOI 10.1126/sciadv.aei3813）：仅南海训练即可迁移东热带太平洋与南印度洋。"
+    },
+    {
+      "id": "wx-sciadv-ocean-circle-20261128",
+      "title": "中山大学海洋科学学院研究团队建立了物理嵌入神经网络海浪建模的新范式！",
+      "titleEn": "SYSU SMS team establishes a new paradigm for physics-embedded neural wave modeling",
+      "date": "2026-11-28",
+      "link": "https://mp.weixin.qq.com/s/80IWzBMvG2p_Z4A350z3Aw",
+      "source": "海洋知圈",
+      "sourceEn": "Ocean Circle (WeChat)",
+      "type": "media",
+      "channel": "wechat",
+      "snippet": "卢文芳团队 NeuralSWM 发表于 Science Advances；杨光宇、蒋浩宇共同一作，开源代码已发布。"
+    },
+    {
+      "id": "wx-sciadv-aihaiqi-20261128",
+      "title": "Science Advances｜中山大学卢文芳团队：把物理方程嵌进神经网络，NeuralSWM海浪模式换个区域也能算准",
+      "titleEn": "Science Advances | Lu group NeuralSWM embeds physics in neural nets for cross-region waves",
+      "date": "2026-11-28",
+      "link": "https://mp.weixin.qq.com/s/L2W7QJb7DCIp__q4kV0c2A",
+      "source": "AI海气",
+      "sourceEn": "AI Ocean-Atmosphere (WeChat)",
+      "type": "media",
+      "channel": "wechat",
+      "snippet": "介绍 NeuralSWM 物理–AI 融合框架、跨海域零样本能力与相对传统谱模式约百倍加速。"
+    },
     {
       "id": "wx-zhuhai-ai-ocean-lab-20261123",
       "title": "喜报！中山大学海洋科学学院牵头申报“珠海市人工智能海洋学重点实验室”获批认定为珠海市重点实验室（学科类）！",
@@ -14,6 +86,18 @@
       "type": "award",
       "channel": "wechat",
       "snippet": "珠海市科技创新局公布2026年度珠海市重点实验室认定名单。学院牵头申报的“珠海市人工智能海洋学重点实验室”获批为学科类市重点实验室，卢文芳副教授任副主任。"
+    },
+    {
+      "id": "wx-nwm-ocean-circle-20260823",
+      "title": "陈大可院士参与！董昌明教授团队联合中山大学卢文芳副教授团队构建国际上首个人工智能和数值模式混合的海浪智能模式！",
+      "titleEn": "First hybrid AI–numerical wave model, with Academician Chen Dake among the authors",
+      "date": "2026-08-23",
+      "link": "https://mp.weixin.qq.com/s/H6et6892yKizVcq7bR-TRw",
+      "source": "海洋知圈",
+      "sourceEn": "Ocean Circle (WeChat)",
+      "type": "media",
+      "channel": "wechat",
+      "snippet": "杨光宇为第一作者，卢文芳与董昌明为共同通讯作者。神经波浪模型论文发表于 Ocean Engineering，陈大可院士参与。"
     },
     {
       "id": "wx-ai-ocean-labs-20261118",
@@ -40,6 +124,18 @@
       "snippet": "10月31日至11月1日，厦大物理海洋与气象系系友返校。2013级系友卢文芳作主题报告，分享人工智能与物理海洋交叉及“数值-智能混合”海洋模型新范式；报道含现场照片。"
     },
     {
+      "id": "wx-mcc2026-award",
+      "title": "喜报丨我院学子在MCC2026海洋计算挑战赛中获得佳绩",
+      "titleEn": "SMS News | Students awarded at MCC 2026 Ocean Computing Challenge",
+      "date": "2026-08-29",
+      "link": "https://mp.weixin.qq.com/s/rqgsJDsYVHudRCTd5uOLQw",
+      "source": "中山大学海洋科学",
+      "sourceEn": "SYSU Marine Sciences (WeChat)",
+      "type": "media",
+      "channel": "wechat",
+      "snippet": "第四届海洋智能计算大会暨海洋计算挑战赛（MCC 2026）全国总决赛在成都举行。卢文芳副教授指导“不吃压力”队获海浪奖（三等奖）。"
+    },
+    {
       "id": "wx-sst-sla-20261004",
       "title": "海院科研动态（180）| 我院研究团队在海表变量智能预报领域取得连续进展",
       "titleEn": "Research highlight: consecutive progress in intelligent sea-surface forecasting",
@@ -64,18 +160,6 @@
       "snippet": "“不吃压力”队（杨光宇、黄南翔、方希泓、孙浩宸）在卢文芳副教授与吴长茂老师指导下获海浪奖（三等奖），三天模拟由 6606 秒压缩至 2000 秒以内。"
     },
     {
-      "id": "sysu-article10910",
-      "title": "海院科研动态（175）| 我院研究团队在人工智能与数值模式混合的海浪智能模型领域取得创新性突破",
-      "titleEn": "Research highlight: hybrid AI–numerical wave model",
-      "date": "2026-09-07",
-      "link": "https://marine.sysu.edu.cn/article/10910",
-      "source": "中山大学海洋科学学院",
-      "sourceEn": "School of Marine Sciences, SYSU",
-      "type": "media",
-      "channel": "college",
-      "snippet": "杨光宇为第一作者、卢文芳与董昌明为共同通讯作者的神经波浪模型论文发表于 Ocean Engineering。"
-    },
-    {
       "id": "wx-oe-nwm-20260906",
       "title": "海院科研动态（175）| 我院研究团队在人工智能与数值模式混合的海浪智能模型领域取得创新性突破",
       "titleEn": "Research highlight: hybrid AI–numerical wave model",
@@ -86,18 +170,6 @@
       "type": "media",
       "channel": "wechat",
       "snippet": "杨光宇为第一作者、卢文芳与董昌明为共同通讯作者的神经波浪模型论文发表于 Ocean Engineering。"
-    },
-    {
-      "id": "wx-mcc2026-award",
-      "title": "喜报丨我院学子在MCC2026海洋计算挑战赛中获得佳绩",
-      "titleEn": "SMS News | Students awarded at MCC 2026 Ocean Computing Challenge",
-      "date": "2026-08-29",
-      "link": "https://mp.weixin.qq.com/s/rqgsJDsYVHudRCTd5uOLQw",
-      "source": "中山大学海洋科学",
-      "sourceEn": "SYSU Marine Sciences (WeChat)",
-      "type": "media",
-      "channel": "wechat",
-      "snippet": "第四届海洋智能计算大会暨海洋计算挑战赛（MCC 2026）全国总决赛在成都举行。卢文芳副教授指导“不吃压力”队获海浪奖（三等奖）。"
     },
     {
       "id": "wx-olar-forum-20260721",
@@ -144,6 +216,18 @@
       "channel": "wechat"
     },
     {
+      "id": "wx-shenlan-class-20260822",
+      "title": "“深蓝”拔尖班 | 听师兄师姐说",
+      "titleEn": "Shenlan honors class: notes from senior students",
+      "date": "2026-08-22",
+      "link": "https://mp.weixin.qq.com/s/MWhhaC76-nMOPc42D_Qlpg",
+      "source": "中山大学海洋科学",
+      "sourceEn": "SYSU Marine Sciences (WeChat)",
+      "type": "media",
+      "channel": "wechat",
+      "snippet": "担任大学生创新创业训练计划省级项目《面向次表层海洋热浪研究的三维智能重建》负责人，在卢文芳老师指导下推进项目研究。"
+    },
+    {
       "id": "wx-seed-olar-he",
       "title": "公众号报道：海平面异常智能预报相关成果",
       "date": "2026",
@@ -161,7 +245,7 @@
       "sourceEn": "School of Marine Sciences, SYSU",
       "type": "media",
       "channel": "college",
-      "snippet": "为深入贯彻落实海洋强国、数字中国等国家战略，积极拥抱人工智能赋能海洋科技创新的时代浪潮，4月24—26日，第五届人工智能海洋学论坛在济南举办。本次论坛以“智能驱动 慧识四海”为主题，由中国海洋学会人工智能海洋学专业委员会、齐鲁工业大学（山东省科学院）、南京信息工程大学主办。论坛汇聚了潘德炉、陈大可、蒋兴伟、邱志明、王军成、笪良龙等两院院士，以及来自全国80余家单位的近500位专家学者。我院副院长赵俊教授、卢文芳 副教授 、“深蓝”拔尖班学生共16位师生参加了本次会议。会议期间，我院师生共展出5份学术展报，完成3场口头汇报，充分展现了学"
+      "snippet": "为深入贯彻落实海洋强国、数字中国等国家战略，积极拥抱人工智能赋能海洋科技创新的时代浪潮，4月24—26日，第五届人工智能海洋学论坛在济南举办。本次论坛以“智能驱动 慧识四海”为主题，由中国海洋学会人工智能海洋学专业委员会、齐鲁工业大学（山东省科学院）、南京信息工程大学主办。论坛汇聚了潘德炉、陈大可、蒋兴伟、邱志明、王军成、笪良龙等两院院士，以及来自全国80余家单位的近500位专家学者。我院副院长赵俊教授、卢文芳副教授、“深蓝”拔尖班学生共16位师生参加了本次会议。会议期间，我院师生共展出5份学术展报，完成3场口头汇报，充分展现了学院在交叉领域的前沿探索与科研活力。我院师生参加第五届人工智能海洋"
     },
     {
       "id": "sysu-article10722",
@@ -172,7 +256,7 @@
       "sourceEn": "School of Marine Sciences, SYSU",
       "type": "media",
       "channel": "college",
-      "snippet": "为积极响应国家人工智能发展战略，落实《中山大学推进人工智能发展工作方案》要求，深化海洋科学与人工智能交叉领域的人才培养改革，2026年2月2日，我院海洋动力过程与气候教研室（系）副主任张恒副教授、卢文芳副教授赴厦门大学海洋与地球学院，开展人工智能课程建设交流研讨会，与厦门大学物理海洋与气象系主任吕柯伟、副主任林宏阳等教师同行深入分享课程建设经验，共探智能化时代海洋人才培养新路径。作为国内高校中较早系统性开设人工智能海洋学课程的教学单位，我院自2023年起持续探索并迭代优化《人工智能海洋学》课程教学体系，将机器学习、深度学习等前沿技术系统性融入海洋科学核心教学环节。交流中，卢文芳副教授重点分享了"
+      "snippet": "为积极响应国家人工智能发展战略，落实《中山大学推进人工智能发展工作方案》要求，深化海洋科学与人工智能交叉领域的人才培养改革，2026年2月2日，我院海洋动力过程与气候教研室（系）副主任张恒副教授、 卢文芳 副教授赴厦门大学海洋与地球学院，开展人工智能课程建设交流研讨会，与厦门大学物理海洋与气象系主任吕柯伟、副主任林宏阳等教师同行深入分享课程建设经验，共探智能化时代海洋人才培养新路径。作为国内高校中较早系统性开设人工智能海洋学课程的教学单位，我院自2023年起持续探索并迭代优化《人工智能海洋学》课程教学体系，将机器学习、深度学习等前沿技"
     },
     {
       "id": "sysu-article10727",
@@ -183,7 +267,7 @@
       "sourceEn": "School of Marine Sciences, SYSU",
       "type": "media",
       "channel": "college",
-      "snippet": "2026年3月2日，为进一步推动海洋科学领域的国际学术交流与合作，澳大利亚新南威尔士大学王小华教授应邀来访我院，就前沿科学研究、学科交叉融合及国际合作人才培养等议题进行交流座谈。座谈由我院院长王东晓教授主持，教研室副主任叶雷平副教授、卢文芳副教授及各研究方向教师代表共同参会。会议伊始，王东晓教授对王小华教授的到访表示热烈欢迎，并详细介绍了学院的发展历程、师资规模、学科建设与人才培养成果。他重点阐述了我院近年来科研实力的稳步提升，以及国家级、省部级科研平台的建设情况。王东晓教授表示，学院始终紧密围绕国家海洋强国战略与粤港澳大湾区建设需求，在海洋动力、生态与技术等领域已取得一系列显著成果，期待未来"
+      "snippet": "2026年3月2日，为进一步推动海洋科学领域的国际学术交流与合作，澳大利亚新南威尔士大学王小华教授应邀来访我院，就前沿科学研究、学科交叉融合及国际合作人才培养等议题进行交流座谈。座谈由我院院长王东晓教授主持，教研室副主任叶雷平副教授、 卢文芳 副教授及各研究方向教师代表共同参会。会议伊始，王东晓教授对王小华教授的到访表示热烈欢迎，并详细介绍了学院的发展历程、师资规模、学科建设与人才培养成果。他重点阐述了我院近年来科研实力的稳步提升，以及国家级、省部级科研平台的建设情况。王东晓教授表示，学院始终紧密围绕国家海洋强国战略与粤港澳大湾区建设"
     },
     {
       "id": "sysu-article10316",
@@ -194,7 +278,7 @@
       "sourceEn": "School of Marine Sciences, SYSU",
       "type": "media",
       "channel": "college",
-      "snippet": "为促进海洋科学的学科交流与发展，提高学生的学习力、思想力和行动力，营造良好的学术氛围，2024年12月8日，由 中山大学海洋 科学学院主办， 中山大学海洋 科学学院研究生会承办的第九届“海纳百川”模拟国际学术论坛在中山大学珠海校区海琴四号南方海洋实验室举行。来自 中山大学海洋 科学学院、海洋工程与技术学院、大气科学学院、地球科学与工程学院的近200名老师、研究生及本科生参加了活动。本次会议以学术报告和展板展示"
+      "snippet": "为促进海洋科学的学科交流与发展，提高学生的学习力、思想力和行动力，营造良好的学术氛围，2024年12月8日，由中山大学海洋科学学院主办，中山大学海洋科学学院研究生会承办的第九届“海纳百川”模拟国际学术论坛在中山大学珠海校区海琴四号南方海洋实验室举行。来自中山大学海洋科学学院、海洋工程与技术学院、大气科学学院、地球科学与工程学院的近200名老师、研究生及本科生参加了活动。本次会议以学术报告和展板展示的形式开展，经专家评审，共有26个口头报告和47份展板入选。 主论坛与会人员合影 2024级物理海洋学硕士研究生杨光宇与2022级本科生迪拉热主持活动 开幕式"
     },
     {
       "id": "sysu-article10759",
@@ -204,7 +288,17 @@
       "sourceEn": "School of Marine Sciences, SYSU",
       "type": "media",
       "channel": "college",
-      "snippet": "雨润春泥，学海同舟。阳春三月，我院2025级2班在班主任卢文芳老师和青年教师专职辅导员彭娟老师的带领下，赴广州十三行博物馆开展春日研学实践活动。途中春雨绵绵，同学们满怀热忱赴约，在古韵文脉中放松身心、凝聚情谊。广州十三行博物馆被誉为清代“天子南库”，是海上丝绸之路商贸繁荣与中外文化交融的文化殿堂。伴着春雨，同学们有序抵达场馆，静心驻足，在详实的图文展板、珍贵的文物藏品与逼真的还原场景中，品读十三行的辉煌历程。同学们流连于广彩瓷器、外销画作与商船模型前，领略粤商开放包容和锐意进取的精神风貌，探寻中外文化交流的印记。参观结束后，同学们欢聚一堂，放声欢唱，用青春旋律驱散疲惫；集体用餐时围坐畅谈观展感"
+      "snippet": "雨润春泥，学海同舟。阳春三月，我院2025级2班在班主任 卢文芳 老师和青年教师专职辅导员彭娟老师的带领下，赴广州十三行博物馆开展春日研学实践活动。途中春雨绵绵，同学们满怀热忱赴约，在古韵文脉中放松身心、凝聚情谊。广州十三行博物馆被誉为清代“天子南库”，是海上丝绸之路商贸繁荣与中外文化交融的文化殿堂。伴着春雨，同学们有序抵达场馆，静心驻足，在详实的图文展板、珍贵的文物藏品与逼真的还原场景中，品读十三行的辉煌历程。同学们流连于广彩瓷器、外销画作与商船模型前，领略粤商开放包容和锐意进取的精神风貌，探寻中外文化交流的印记。参观结束后，同学们"
+    },
+    {
+      "id": "sysu-article11063",
+      "title": "喜报 | 我院“ 珠海 市人工智能海洋学重点实验室”获批认定",
+      "link": "https://marine.sysu.edu.cn/article/11063",
+      "source": "中山大学海洋科学学院",
+      "sourceEn": "School of Marine Sciences, SYSU",
+      "type": "media",
+      "channel": "college",
+      "snippet": "近日， 珠海 市科技创新局公布2026年度 珠海 市重点实验室认定名单，由我院牵头申报的“ 珠海 市人工智能海洋学重点实验室”获批认定为 珠海 市重点实验室（学科类）。本次全市共认定27家，其中学科类11家、企业类16家。 珠海 市人工智能海洋学重点实验室（Z-AIO）依托中山大学建设，由海洋科学学"
     },
     {
       "id": "sysu-article10527",
@@ -227,6 +321,16 @@
       "snippet": "一、 会议背景 2023年和2024年12月，由中山大学与南方海洋科学与工程广东省实验室(珠海)共同主办，中山大学海洋科学学院承办的第一届、第二届中山大学海洋系统科学开放年会在珠海校区举行，来自多个国家(地区)高校、科研单位的专家学者、学生代表和企业代表相聚珠海，围绕海洋系统科学领域前沿科学问题进行研讨。为秉承优良传统，加强海洋科技创新，促进海洋研究各系统、各单位和各专业的国际合作与交流，推动海洋科学研究发展，第三届中山大学海洋系统科学开放年会拟于2025年10月17-20日在中山大学珠海校区召开，由中山大学与南方海洋科学与工程广东省实验室（珠海）共同主办，中山大学海洋科学学院承办，期待从"
     },
     {
+      "id": "sysu-article10978",
+      "title": "我院MCC2026海洋计算挑战赛获奖团队技术攻坚纪实",
+      "link": "https://marine.sysu.edu.cn/article/10978",
+      "source": "中山大学海洋科学学院",
+      "sourceEn": "School of Marine Sciences, SYSU",
+      "type": "media",
+      "channel": "college",
+      "snippet": "日前，我院学子在第四届海洋智能计算大会暨海洋计算挑战赛（MCC 2026）全国总决赛中斩获佳绩（https://mp.weixin.qq.com/s/rqgsJDsYVHudRCTd5uOLQw）。其中，由我院杨光宇、黄南翔、方希泓、孙浩宸四名同学组成的 “不吃压力” 队，在 卢文芳 副教授与中国科学院软件研究所吴长茂老师共同指导下荣获海浪奖（三等奖），其参赛成果在运行效率与计算精度上均表现突出。现将该团队参赛攻坚情况刊发，全面展现我院学子在海洋科学与高性能计算交叉领域的实践能力与科研素养。本次总决赛以双向嵌套的ROMS-CoSiNE"
+    },
+    {
       "id": "sysu-article10705",
       "title": "海科院新闻 | 第十届“海纳百川”模拟国际学术论坛顺利举办",
       "date": "2025-12-21",
@@ -236,216 +340,6 @@
       "type": "media",
       "channel": "college",
       "snippet": "2025年12月21日，第十届“海纳百川”模拟国际学术论坛在珠海校区海琴四号楼举办。学院院长王东晓教授、副院长赵俊教授、党委副书记黄鑫、孙晓乐教授、高志增副教授、陈伟副教授、于威副教授、张弯弯副研究员出席了开幕式。来自南方海洋科学与工程广东省实验室（珠海）、澳门大学科技学院、中山大学海洋科学学院、海洋工程与技术学院和大气科学学院等多个单位的150余名老师和学生参加了论坛。开幕式上，王东晓教授向为论坛倾注心力的师生表达了诚挚的谢意，并对所有与会者表示热烈的欢迎。他鼓励同学们把握论坛契机，积极展示与交流，锻炼学术表达与思辨能力，将个人科研与国家发展紧密相连。开幕式与会人员合影孙晓乐教授应邀作题为“"
-    },
-    {
-      "id": "wx-5Y2X5Lqs5L-h5oGv5bel56iL5aSn",
-      "title": "南京信息工程大学海洋科学学院董昌明教授团队联合中山大学卢文芳副教授团队,在人工智能与数值模式混合的智能模型研究方面取得创新性突破",
-      "date": "2026-08-24",
-      "link": "https://mp.weixin.qq.com/s?src=11&timestamp=1788101813&ver=6936&signature=lGnxYPQGf6bq9DaSG7NQz5g43mUWM9qDSAkYF4SUf9sJ51vD3mTkh7wHPTW13GUoz6wDoElRMmlWnANNXd*Jjd9Pg3HtdeXuzd-AzqcysYkaHfwHfuJJHUxj6RoOxzHO&new=1",
-      "source": "happy科研",
-      "sourceEn": "WeChat (Sogou search)",
-      "type": "media",
-      "channel": "wechat",
-      "snippet": "近日,南京信息工程大学海洋科学学院董昌明教授团队联合中山大学卢文芳副教授团队,在人工智能与数值模式混合的智能模型研究方..."
-    },
-    {
-      "id": "wx-5Lit5bGx5aSn5a2m5rW35rSL57O7",
-      "title": "中山大学海洋系统科学开放年会(2023)“海洋动力过程与气候”分会场",
-      "date": "2023-12-24",
-      "link": "https://mp.weixin.qq.com/s?src=11&timestamp=1788101813&ver=6936&signature=cQcBO9qbx9GXPs8QXQj8ZT5lAUMQiw3STUjU5aCJPOmPNQwkfeTXtdFXtjQo79kcMIl*U0eWNPZ4GVWzia5t9qGMfkWTt4kKytdCvm--s-dmCVIdXEwlkt7eFs7jMFOl&new=1",
-      "source": "中山大学海洋科学",
-      "sourceEn": "WeChat (Sogou search)",
-      "type": "media",
-      "channel": "wechat",
-      "snippet": "的倪钦彪详细介绍了冷反气旋涡和暖气旋涡的形成机制第二场报告由中山大学海洋科学学院卢文芳副教授、叶雷平助理教授主持,自然..."
-    },
-    {
-      "id": "wx-5rW36Zmi56eR56CU5Yqo5oCBKDYz",
-      "title": "海院科研动态(63)| 来志刚教授研究团队构建海洋藻华事件系统性提取分析的技术框架",
-      "date": "2022-08-24",
-      "link": "https://mp.weixin.qq.com/s?src=11&timestamp=1788101813&ver=6936&signature=cQcBO9qbx9GXPs8QXQj8ZT5lAUMQiw3STUjU5aCJPOlsomZ*jn9MeGRfwfe2uBuzdp*068rf0afT-WCjke3D6TDg7IsnNKusJVK-OG8Y7DO6ZiSWQEmGlEEHxmpsuaYv&new=1",
-      "source": "中山大学海洋科学",
-      "sourceEn": "WeChat (Sogou search)",
-      "type": "media",
-      "channel": "wechat",
-      "snippet": "观测揭示台风导致的近惯性波能量传至深海海底END来源:海洋科学学院编辑:黄菲初审:卢文芳、林奇琦、曾瑛审核:邹世春、廖喜..."
-    },
-    {
-      "id": "wx-TFRP5Zu95a626YeN54K55a6e6aqM",
-      "title": "LTO国家重点实验室学术报告2022-6",
-      "date": "2022-04-11",
-      "link": "https://mp.weixin.qq.com/s?src=11&timestamp=1788101813&ver=6936&signature=*2QWSO1d6xoY6WCgdce26nUnrzZ5O2ScD99KQ9eMHnNZ-eWL59c0LyuK9yWzdKXrzBPzVNUKMR0X2VIRYzP*jV5YGujsdbtMUMQN6LYwGUrWAWEsaSQhq7tSPy*Ydagp&new=1",
-      "source": "热带海洋环境国家重点实验室",
-      "sourceEn": "WeChat (Sogou search)",
-      "type": "media",
-      "channel": "wechat",
-      "snippet": "芳中山大学海洋科学学院副教授报告人简介卢文芳,中山大学海洋科学学院副教授,“百人计划”引进人才、福建省高层次人才C类...."
-    },
-    {
-      "id": "wx-5a2m5pyv6aKE5ZGKIHwg5Lq65bel",
-      "title": "学术预告 | 人工智能海洋学 - Where Are We and Where Are We Going?",
-      "date": "2022-12-16",
-      "link": "https://mp.weixin.qq.com/s?src=11&timestamp=1788101813&ver=6936&signature=PG4NRc0uXOdtuZV1dslAVR2qbxwp0khYHMdlfkKdy*pr*w1I3HWZXp1ZJ2L0UM-y-h1*JaSssatosqvDJkuCsLqn7WhgCDL-uIQYGihpptcsJsBiw1zO-r2rAnrGLZA*&new=1",
-      "source": "南方海洋实验室",
-      "sourceEn": "WeChat (Sogou search)",
-      "type": "media",
-      "channel": "wechat",
-      "snippet": "4主持人:卢文芳 副教授(中山大学海洋科学学院)nfhy原创文章,如需转载请注明出处文案:南方海洋实验室图片:南方海洋实验室..."
-    },
-    {
-      "id": "wx-5Zyo5Lit5aSnLOi_meS6m-acrOen",
-      "title": "在中大,这些本科生发了论文!",
-      "date": "2024-05-03",
-      "link": "https://mp.weixin.qq.com/s?src=11&timestamp=1788101813&ver=6936&signature=TqY4E1bJEzuB*jgegFrTZmV7MYkmAkjQyX-huhvt0UlDuuS6tCGtFBJPLI44nha5j49zyjndMlvltbuwdZbnaV8i6Xs2lmrdsMy4kb83f6K-eGpbCCKeRvwrRJpczB4e&new=1",
-      "source": "中大学工",
-      "sourceEn": "WeChat (Sogou search)",
-      "type": "media",
-      "channel": "wechat",
-      "snippet": "壹·中山大学海洋科学学院本科生大创团队杨光宇(第一作者)、... 该大创项目指导老师和论文通讯作者为卢文芳副教授,该论文还得..."
-    },
-    {
-      "id": "wx-5Lit54-g56eR5oqA55y8IHwg5rC0",
-      "title": "中珠科技眼 | 水中的“沙尘暴”——有害藻华",
-      "date": "2022-10-05",
-      "link": "https://mp.weixin.qq.com/s?src=11&timestamp=1788101813&ver=6936&signature=WMd923LQHV*ho8Oxc*EiRslSyVdp-SqioAvxw0Bcm0ICRpI9IP3TLOSqnryaXtTenOhOMmScrWirZhgtmfvBgwstQ47gjF*7bRjaO6NMmvbeGwJRuDODTyT4nJRPGySo&new=1",
-      "source": "中山大学图书馆",
-      "sourceEn": "WeChat (Sogou search)",
-      "type": "media",
-      "channel": "wechat",
-      "snippet": "// 南方海洋科学与工程广东省实验室(珠海)深海生命与生态过程创新团队卢文芳副教授提出海洋藻华事件提取分析的技术框架,以南..."
-    },
-    {
-      "id": "wx-5rW3wrfnoJTlrabmnK8gfCDpooTl",
-      "title": "海·研学术 | 预告:Dynamical Decomposition of Multiscale Oceanic Motions",
-      "date": "2023-04-10",
-      "link": "https://mp.weixin.qq.com/s?src=11&timestamp=1788101813&ver=6936&signature=cQcBO9qbx9GXPs8QXQj8ZT5lAUMQiw3STUjU5aCJPOk250B0snKKD2Ni4D5sS1Sfvm2ci*QTZDflDY2BdydQozxQQkyWYUwhRmNnRbgBP8INRUdoV8hyik9*Lu0tVTdv&new=1",
-      "source": "中山大学海洋科学",
-      "sourceEn": "WeChat (Sogou search)",
-      "type": "media",
-      "channel": "wechat",
-      "snippet": "博士后(南方海洋科学与工程广东省实验室(珠海))主持人卢文芳 副教授(中山大学海洋科学学院)报告内容简介:Oceanic flows ..."
-    },
-    {
-      "id": "wx-5rW3wrfnoJTlrabmnK8gfCDorrLl",
-      "title": "海·研学术 | 讲座预告:李晓峰-人工智能海洋学 - Where Are We and Where Are We Going?",
-      "date": "2022-12-15",
-      "link": "https://mp.weixin.qq.com/s?src=11&timestamp=1788101813&ver=6936&signature=cQcBO9qbx9GXPs8QXQj8ZT5lAUMQiw3STUjU5aCJPOl4kd5AUErNhzIyQ1z*h3teBRpeCJ1hXAQ32-PHi01unhCcS32s45GXhXRV5S2277f90AaQjdgDRtac*brstJPa&new=1",
-      "source": "中山大学海洋科学",
-      "sourceEn": "WeChat (Sogou search)",
-      "type": "media",
-      "channel": "wechat",
-      "snippet": "研究员(中国科学院海洋研究所)主持人 卢文芳 副教授(中山大学海洋科学学院)报告内容简介人工智能是新一轮科技革命和产业变..."
-    },
-    {
-      "id": "wx-5rW36Zmi5paw6L-b5Lq65omNKDEy",
-      "title": "海院新进人才(123)|秦孝伟博士后,海洋生物养殖与环境研究团队",
-      "date": "2022-01-15",
-      "link": "https://mp.weixin.qq.com/s?src=11&timestamp=1788101813&ver=6936&signature=cQcBO9qbx9GXPs8QXQj8ZT5lAUMQiw3STUjU5aCJPOmro3ZeWeRsMd86dSsvktYhJAVMFWST50Erj-AUHY27iTheMbDkw44KBF5Mp6KYMzeo6n5aH-it6-QHKN8BzRrf&new=1",
-      "source": "中山大学海洋科学",
-      "sourceEn": "WeChat (Sogou search)",
-      "type": "media",
-      "channel": "wechat",
-      "snippet": "于2022年1月正式加入中山大学海洋科学学院.秦孝伟2021年8月... 卢文芳副教授,计算海洋科学与海洋数模研究团队海院新进人才(..."
-    },
-    {
-      "id": "wx-5rW36Zmi5paw6L-b5Lq65omNKDEy",
-      "title": "海院新进人才(124)| 王园园博士后,海洋生物养殖与环境研究团队",
-      "date": "2022-02-18",
-      "link": "https://mp.weixin.qq.com/s?src=11&timestamp=1788101813&ver=6936&signature=cQcBO9qbx9GXPs8QXQj8ZT5lAUMQiw3STUjU5aCJPOkubgnomKclxds4kTdq64iS2dfm67o*W8xvr7WZd0S7SS0F3nGCcAallrGHKe4MdbQS3ZZvOHmr21yL4DqCmYzF&new=1",
-      "source": "中山大学海洋科学",
-      "sourceEn": "WeChat (Sogou search)",
-      "type": "media",
-      "channel": "wechat",
-      "snippet": "于2022年2月正式加入中山大学海洋科学学院. ... 卢文芳副教授,计算海洋科学与海洋数模研究团队海院新进人才(..."
-    },
-    {
-      "id": "wx-5rW36Zmi5paw6L-b5Lq65omNKDEy",
-      "title": "海院新进人才(125)| 李嵩博士后,海洋微型生物与物质循环研究团队",
-      "date": "2022-03-04",
-      "link": "https://mp.weixin.qq.com/s?src=11&timestamp=1788101813&ver=6936&signature=cQcBO9qbx9GXPs8QXQj8ZT5lAUMQiw3STUjU5aCJPOksruWRIg-BoQ9MAbKOC4jNA1Ao2Th0ZX8IhV2aqHrqimabhIKeeJCy9ryBrX6eAO9uERhM*gZmlNvSsGqqxnjz&new=1",
-      "source": "中山大学海洋科学",
-      "sourceEn": "WeChat (Sogou search)",
-      "type": "media",
-      "channel": "wechat",
-      "snippet": "于2022年3月正式加入中山大学海洋科学学院. 李嵩于2022年1月... 卢文芳副教授,计算海洋科学与海洋数模研究团队编辑:何文韬初..."
-    },
-    {
-      "id": "wx-4oCc5rex6JOd4oCd5ouU5bCW54-t",
-      "title": "“深蓝”拔尖班 | 听师兄师姐说",
-      "date": "2026-08-22",
-      "link": "https://mp.weixin.qq.com/s/MWhhaC76-nMOPc42D_Qlpg",
-      "source": "中山大学海洋科学",
-      "sourceEn": "WeChat (Sogou search)",
-      "type": "media",
-      "channel": "wechat",
-      "snippet": "担任大学生创新创业训练计划省级项目《面向次表层海洋热浪研究的三维智能重建》负责人,在卢文芳老师指导下推进项目研究.项目..."
-    },
-    {
-      "id": "wx-5oiR6Zmi5pys56eR55Sf5Zui6Zif",
-      "title": "我院本科生团队在中科院一区Top期刊上发表基于人工智能方法的海水三维硝酸盐重建研究成果",
-      "date": "2024-03-15",
-      "link": "https://mp.weixin.qq.com/s?src=11&timestamp=1788101813&ver=6936&signature=cQcBO9qbx9GXPs8QXQj8ZT5lAUMQiw3STUjU5aCJPOld4ZlgK4*EVN6CnL-KKPkpZTPggXflaxYWIByBnvjdH-sE8Ajfq9bnkZ0M5NTfensJeOuGgfKgC5qcRczA3SCY&new=1",
-      "source": "中山大学海洋科学",
-      "sourceEn": "WeChat (Sogou search)",
-      "type": "media",
-      "channel": "wechat",
-      "snippet": "该大创项目指导老师和论文通讯作者为卢文芳副教授,该论文还得到了中山大学来志刚教授和上海交通大学廖恩惠副教授的指导.期刊..."
-    },
-    {
-      "id": "wx-56ys5Y2B5bGK5rW35bOh5Lik5bK4",
-      "title": "第十届海峡两岸海洋环境监测与预报技术研讨会第二轮通知",
-      "date": "2023-10-18",
-      "link": "https://mp.weixin.qq.com/s?src=11&timestamp=1788101814&ver=6936&signature=D4cdNPCP069eo49ra5jo0RvpuvzuIJFZenI7rm0AXbfm*qnRzg8SWj0ls5y29BohMHmbSoXPzOZkkj5THX69oetEqmt4K9DZToeNXPQtbIPrKirRkQIkB99jDUHRv7lY&new=1",
-      "source": "台湾海峡海洋生态系统国家野外站",
-      "sourceEn": "WeChat (Sogou search)",
-      "type": "media",
-      "channel": "wechat",
-      "snippet": "报告人:台湾海洋大学海洋工程科技中心组长报告人:卢文芳 报告人:中山大学副教授议题六海岸带灾害与管理报告人:林雨霏 报告..."
-    },
-    {
-      "id": "wx-MjAyMyDlubTigJzkurrlt6Xmmbro",
-      "title": "2023 年“人工智能海洋学”研究生暑期学校(第一轮通知)(转发)",
-      "date": "2023-06-22",
-      "link": "https://mp.weixin.qq.com/s?src=11&timestamp=1788101814&ver=6936&signature=QBAWwz0vXs0VG4uDpBbwMArm7drAr2Dug8PFDhhWRQrqsy9HKLaIzbv9zGK2OO9VAmgS*i3xxaJLooVWMC3DIPP0KtxqdKBsARXfVBDja5uMzN1lFKL5LJV3GxuBjC*L&new=1",
-      "source": "海岸过程研究",
-      "sourceEn": "WeChat (Sogou search)",
-      "type": "media",
-      "channel": "wechat",
-      "snippet": "教授南京信息工程大学卢文芳 副教授中山大学洪 梅 副教授中国人民解放军国防科技大学宫 响 副教授青岛科技大学韩 莹 副教授南京信..."
-    },
-    {
-      "id": "wx-56eR56CU5Yqo5oCBIHwg5oiR5a6e",
-      "title": "科研动态 | 我实验室深海生命与生态过程创新团队首次构建海洋藻华事件系统性提取分析的技术框架",
-      "date": "2022-08-10",
-      "link": "https://mp.weixin.qq.com/s?src=11&timestamp=1788101814&ver=6936&signature=PG4NRc0uXOdtuZV1dslAVR2qbxwp0khYHMdlfkKdy*qqHQLPInLngOCl2o6TdoIhgjXqsMjdZbHqkxADlJkq0AooHrn11I9lWaFKyjwZwwlOvlg*6kFIT8IL6EoK2LQp&new=1",
-      "source": "南方海洋实验室",
-      "sourceEn": "WeChat (Sogou search)",
-      "type": "media",
-      "channel": "wechat",
-      "snippet": "合作团队来自美国特拉华大学、厦门大学和福州大学.图1 研究技术框架2021年以来,卢文芳副教授已在海洋动力与生态系统遥感反演..."
-    },
-    {
-      "id": "wx-56eR56CU6L-b5bGVfOWOpumXqOWk",
-      "title": "科研进展|厦门大学联合遥感中心团队在海平面上升机制和海气二氧化碳通量影响方面取得新进展",
-      "date": "2024-01-24",
-      "link": "https://mp.weixin.qq.com/s?src=11&timestamp=1788101814&ver=6936&signature=qyKY1X8CB1xzJztfQsbDRMNOuDv2gBiqTu0pmc-YKo8RZd3lav45siTaNyZIFwuTsVVzFBvUWsm7YcoZlReX4LwQL7DsKES-YKuWJmKkneR1tlkLA*iBsCMkLFcjad0o&new=1",
-      "source": "近海海洋环境科学国家重点实验室",
-      "sourceEn": "WeChat (Sogou search)",
-      "type": "media",
-      "channel": "wechat",
-      "snippet": "共同作者包括中山大学卢文芳副教授、美国国家海洋和大气管理局(NOAA)太平洋海洋环境实验室(PMEL)博士后李欣钰,以及特..."
-    },
-    {
-      "id": "wx-nwm-ocean-circle-20260823",
-      "title": "陈大可院士参与！董昌明教授团队联合中山大学卢文芳副教授团队构建国际上首个人工智能和数值模式混合的海浪智能模式！",
-      "titleEn": "First hybrid AI–numerical wave model, with Academician Chen Dake among the authors",
-      "date": "2026-08-23",
-      "link": "https://mp.weixin.qq.com/s/H6et6892yKizVcq7bR-TRw",
-      "source": "海洋知圈",
-      "sourceEn": "Ocean Circle (WeChat)",
-      "type": "media",
-      "channel": "wechat",
-      "snippet": "杨光宇为第一作者，卢文芳与董昌明为共同通讯作者。神经波浪模型论文发表于 Ocean Engineering，陈大可院士参与。"
     }
   ]
 }

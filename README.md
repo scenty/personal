@@ -114,9 +114,11 @@ npm run sync-news   # 写入 src/data/syncedNews.json，再提交即可上线
 > 2026-11-24 新增 [珠海市人工智能海洋学重点实验室获批](https://mp.weixin.qq.com/s/0Qk67UgwgrJs6ROsOPu2RA)（海洋知圈，2026-11-23，卢文芳任副主任）。海洋知圈海浪智能模式稿的搜狗签名链已换成短链 [H6et6892yKizVcq7bR-TRw](https://mp.weixin.qq.com/s/H6et6892yKizVcq7bR-TRw)（发布日由 2026-08-26 更正为 2026-08-23）。首页学生团队下方增加动态活页，整页跳转到 `/#/news`。
 >
 > 同日从动态中移除奖助金公示（article/10891）、大创培育名单（article/10543）、年会第四轮通知（article/10575）、观海临风签名链和 2024 年教职工生日会。青年编委指向 [OLAR 高质量发展](https://mp.weixin.qq.com/s/HYDal3DNTqrgERsFQE2bzw)，良师指向 [2025 年表彰仪式](https://mp.weixin.qq.com/s/IU0e7lYDrGlxrcVdy9SMDA)。「深蓝」拔尖班改为短链 [MWhhaC76-nMOPc42D_Qlpg](https://mp.weixin.qq.com/s/MWhhaC76-nMOPc42D_Qlpg)。
+>
+> 2026-11-24 逐条打开新闻外链：49 条里有 19 条打不开。其中 17 条是过期的搜狗签名链（打开为「参数错误」），另外 2 条论文报道返回 404（厦大重点实验室旧页、2018 年 EurekAlert）。短链和学院官网文章可以打开。
 
 ### `students.ts` / `projects.ts` / `dataProducts.ts`
-学生（含课题）、项目（`duration`、`relatedPublicationIds`）、数据产品（`paperId` 内链）与专著下载。最新主持项目含国家自然科学基金面上项目（2027–2030，南海三维温盐流智能预报-重建中的物理约束与可解释性）。重点研发（海浪—风暴潮）关联 Liu-2024 / Yang-OE-2026 / Yang-SA-2026；广东省面上关联 He-OLAR-2026 与 Huang-GRL-2026。黄南翔为 2026 年入学硕士（原拟保送本科身份已改）。杨光宇、黄南翔、方希泓、孙浩宸的奖项含 MCC2026 海浪奖（全国三等奖）。
+学生（含课题）、项目（`duration`、`relatedPublicationIds`）、数据产品（`paperId` 内链）与专著下载。最新主持项目含国家自然科学基金海岸带重大研究计划培育项目（2027–2029，粤港澳大湾区营养盐源汇复杂网络与临界动力）及面上项目（2027–2030，南海三维温盐流智能预报-重建中的物理约束与可解释性）。重点研发（海浪—风暴潮）关联 Liu-2024 / Yang-OE-2026 / Yang-SA-2026；广东省面上关联 He-OLAR-2026 与 Huang-GRL-2026。黄南翔为 2026 年入学硕士（原拟保送本科身份已改）。杨光宇、黄南翔、方希泓、孙浩宸的奖项含 MCC2026 海浪奖（全国三等奖）。
 
 ## 技术栈
 
@@ -147,7 +149,7 @@ npm run lint
 ### 添加论文
 编辑 `src/data/publications.ts` 数组头部；学生一作填 `firstAuthorId`，并在 `students.ts` 对应学生的 `publications` 列表追加引用串。若有媒体报道，填 `newsCoverage`，会自动出现在动态页。
 
-近期已录入：Yang et al. (2026) *Science Advances*（in press，NeuralSWM，绑 `yang-guangyu`，含图1示意图）；Huang et al. (2026) *Geophysical Research Letters*（黄南翔一作，通讯卢文芳*，绑 `huang-nanxiang`）；He et al. (2026) *Journal of Marine Systems*；Yang et al. (2026) *Ocean Engineering*（双通讯，分别绑 `he-jiangnan` / `yang-guangyu`；已补关键词、亮点、NWM 框架图与公众号/学院报道）。
+近期已录入：Yang et al. (2026) *Science Advances*（NeuralSWM，DOI `10.1126/sciadv.aei3813`，卷 12 期 48，绑 `yang-guangyu`；六篇公众号报道已种子化）；Huang et al. (2026) *Geophysical Research Letters*（黄南翔一作，通讯卢文芳*，绑 `huang-nanxiang`）；He et al. (2026) *Journal of Marine Systems*；Yang et al. (2026) *Ocean Engineering*（双通讯，分别绑 `he-jiangnan` / `yang-guangyu`；已补关键词、亮点、NWM 框架图与公众号/学院报道）。
 
 ### 更新简介 / 奖励 / 教学
 只改 `src/data/profile.ts`（勿在 `Home.tsx` 再写一份 bio）。

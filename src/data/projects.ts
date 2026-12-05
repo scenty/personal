@@ -17,6 +17,22 @@ export interface Project {
 
 export const projects: Project[] = [
   {
+    id: "project-9",
+    title: "粤港澳大湾区营养盐源汇宿命的复杂网络提取及临界动力研究",
+    titleEn:
+      "Complex-Network Extraction and Critical Dynamics of Nutrient Source–Sink Fate in the Guangdong–Hong Kong–Macao Greater Bay Area",
+    fundingSource: "国家自然科学基金海岸带重大研究计划培育项目",
+    fundingSourceEn: "NSFC Major Research Plan on Coastal Zones (Cultivation Project)",
+    role: "主持",
+    roleEn: "PI",
+    duration: "2027–2029",
+    status: "ongoing",
+    description:
+      "从区域地球系统海量模拟中提取营养盐源汇复杂网络，并以 AI 符号回归得到可解释的临界动力方程，解析大湾区生态临界行为。",
+    descriptionEn:
+      "Extracts nutrient source–sink complex networks from regional Earth system simulations and uses AI symbolic regression to derive interpretable critical-dynamics equations for GBA ecosystem tipping behavior.",
+  },
+  {
     id: "project-8",
     title: "南海三维温盐流智能预报-重建中的“硬编码”物理约束及可解释性研究",
     titleEn:

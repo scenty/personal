@@ -311,6 +311,88 @@ async function fetchSogouWechatNews() {
 
 const SEED_NEWS = [
   {
+    id: 'wx-sciadv-college-186-20261202',
+    title:
+      '海院科研动态（186）| Science Advances：我院研究团队在物理嵌入智能模型研究领域取得新突破',
+    titleEn:
+      'Research highlight (186): NeuralSWM physics-embedded wave model in Science Advances',
+    date: '2026-12-02',
+    link: 'https://mp.weixin.qq.com/s/FFDVIso1cosS-n_Eb5S0MQ',
+    source: '中山大学海洋科学',
+    sourceEn: 'SYSU Marine Sciences (WeChat)',
+    type: 'media',
+    channel: 'wechat',
+    snippet:
+      '杨光宇与蒋浩宇为共同一作、卢文芳为通讯作者的 NeuralSWM 论文发表于 Science Advances，实现跨海域零样本海浪谱模拟。',
+  },
+  {
+    id: 'wx-sciadv-earthai-20261130',
+    title: '中山大学研究团队在Science Advances上发表物理嵌入智能模型研究',
+    titleEn: 'SYSU team publishes physics-embedded NeuralSWM in Science Advances (EarthAi)',
+    date: '2026-11-30',
+    link: 'https://mp.weixin.qq.com/s/qTTbGFBAwRXFLpnL6UFNBQ',
+    source: 'EarthAi',
+    sourceEn: 'EarthAi (WeChat)',
+    type: 'media',
+    channel: 'wechat',
+    snippet:
+      '报道卢文芳团队 NeuralSWM 在 Science Advances 发表：物理嵌入神经网络海浪建模与跨海域零样本迁移。',
+  },
+  {
+    id: 'wx-sciadv-zhangjiachuan-20261130',
+    title: 'AI For Earth | SA：物理嵌入式神经海浪模型NeuralSWM',
+    titleEn: 'AI For Earth | SA: physics-embedded neural spectral wave model NeuralSWM',
+    date: '2026-11-30',
+    link: 'https://mp.weixin.qq.com/s/7EpGsnSvJvblw57vxLQr5g',
+    source: '张嘉川的AI星球',
+    sourceEn: "Zhang Jiachuan's AI Planet (WeChat)",
+    type: 'media',
+    channel: 'wechat',
+    snippet:
+      '解读 NeuralSWM：可微传播核心 + StotNet 源汇学习，跨海盆零样本迁移与约 100 倍加速。',
+  },
+  {
+    id: 'wx-sciadv-controlrun-20261129',
+    title: '物理嵌入式AI海浪模型-NeuralSWM：实现跨海域零样本预报',
+    titleEn: 'Physics-embedded NeuralSWM enables cross-basin zero-shot wave prediction',
+    date: '2026-11-29',
+    link: 'https://mp.weixin.qq.com/s/OKlrbnL_MmdIUJWZNA9_ww',
+    source: 'ControlRun',
+    sourceEn: 'ControlRun (WeChat)',
+    type: 'media',
+    channel: 'wechat',
+    snippet:
+      '导读 NeuralSWM（DOI 10.1126/sciadv.aei3813）：仅南海训练即可迁移东热带太平洋与南印度洋。',
+  },
+  {
+    id: 'wx-sciadv-ocean-circle-20261128',
+    title: '中山大学海洋科学学院研究团队建立了物理嵌入神经网络海浪建模的新范式！',
+    titleEn: 'SYSU SMS team establishes a new paradigm for physics-embedded neural wave modeling',
+    date: '2026-11-28',
+    link: 'https://mp.weixin.qq.com/s/80IWzBMvG2p_Z4A350z3Aw',
+    source: '海洋知圈',
+    sourceEn: 'Ocean Circle (WeChat)',
+    type: 'media',
+    channel: 'wechat',
+    snippet:
+      '卢文芳团队 NeuralSWM 发表于 Science Advances；杨光宇、蒋浩宇共同一作，开源代码已发布。',
+  },
+  {
+    id: 'wx-sciadv-aihaiqi-20261128',
+    title:
+      'Science Advances｜中山大学卢文芳团队：把物理方程嵌进神经网络，NeuralSWM海浪模式换个区域也能算准',
+    titleEn:
+      'Science Advances | Lu group NeuralSWM embeds physics in neural nets for cross-region waves',
+    date: '2026-11-28',
+    link: 'https://mp.weixin.qq.com/s/L2W7QJb7DCIp__q4kV0c2A',
+    source: 'AI海气',
+    sourceEn: 'AI Ocean-Atmosphere (WeChat)',
+    type: 'media',
+    channel: 'wechat',
+    snippet:
+      '介绍 NeuralSWM 物理–AI 融合框架、跨海域零样本能力与相对传统谱模式约百倍加速。',
+  },
+  {
     id: 'wx-zhuhai-ai-ocean-lab-20261123',
     title:
       '喜报！中山大学海洋科学学院牵头申报“珠海市人工智能海洋学重点实验室”获批认定为珠海市重点实验室（学科类）！',

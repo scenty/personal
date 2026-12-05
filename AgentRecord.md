@@ -1,5 +1,45 @@
 # Agent 工作记录
 
+## 2026-12-05：Science Advances（NeuralSWM）公众号报道入库并转正式出版
+
+### 说明
+延续公众号种子写入流程（参见 2026-11-18 等）。六篇为 NeuralSWM / SA 通稿；ControlRun 文给出正式出版信息，顺带去掉 `in press`。
+
+### 处理
+1. 六条写入 `syncedNews.json` 与 `SEED_NEWS`（按发布日新→旧）：学院 186（12-02）、EarthAi / 张嘉川的AI星球（11-30）、ControlRun（11-29）、海洋知圈 / AI海气（11-28）
+2. `yang-2026-sciadv`：补 DOI `10.1126/sciadv.aei3813`、卷期 12(48)、IF 13.9、`codeLink`、六条 `newsCoverage`；移除 `status: in press`
+3. `students.ts` 杨光宇引用串去掉 `(in press)`
+
+### 相关文件
+`src/data/syncedNews.json`、`scripts/sync-news.mjs`、`src/data/publications.ts`、`src/data/students.ts`、`README.md`
+
+---
+
+## 2026-12-05：新增国自然海岸带重大研究计划培育项目
+
+### 说明
+与 2026-08-30 录入国自然面上项目同类维护。据申报 PPT 新增主持项目；简介与项目页导语同步补「重大研究计划培育」。
+
+### 处理
+1. `projects.ts` 头部新增 `project-9`：粤港澳大湾区营养盐源汇宿命的复杂网络提取及临界动力研究；资助「国家自然科学基金海岸带重大研究计划培育项目」；主持；2027–2029；进行中
+2. 一句话创新点（中英）：从区域地球系统海量模拟提取营养盐源汇复杂网络，并以 AI 符号回归得到可解释的临界动力方程，解析大湾区生态临界行为
+3. `profile.ts`、`LanguageContext.tsx`、`README.md` 同步表述
+
+### 相关文件
+`src/data/projects.ts`、`src/data/profile.ts`、`src/contexts/LanguageContext.tsx`、`README.md`
+
+---
+
+## 2026-11-24：逐条打开新闻链接
+
+### 结果
+新闻页外链共 49 条，打不开 19 条。17 条是搜狗签名链，打开为微信「参数错误」（含 happy科研 2026-08-24 的海浪智能模型稿）。另有论文报道 2 条 HTTP 404：厦门大学国家重点实验室 `mel.xmu.edu.cn/supervisefile.asp?id=881`，以及 2018 年 EurekAlert `pub_releases_ml/2018-09/scp-5090318.php`。短链公众号和学院官网文章可以打开。本次只核对，未改链接。
+
+### 相关文件
+`src/data/syncedNews.json`、`src/data/publications.ts`
+
+---
+
 ## 2026-11-24：删减新闻并改两条获奖链接
 
 ### 处理

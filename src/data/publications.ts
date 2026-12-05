@@ -40,6 +40,13 @@ export const publications: Publication[] = [
     year: 2026,
     title: "Physics-embedded Neural Spectral Wave Model",
     journal: "Science Advances",
+<<<<<<< Updated upstream
+=======
+    volume: "12",
+    issue: "48",
+    doi: "10.1126/sciadv.aei3813",
+    doiLink: "https://doi.org/10.1126/sciadv.aei3813",
+>>>>>>> Stashed changes
     isFirstAuthor: false,
     isCorrespondingAuthor: true,
     doi: "10.1126/sciadv.aei3813",
@@ -47,6 +54,7 @@ export const publications: Publication[] = [
     firstAuthorId: "yang-guangyu",
     quartile: "Q1",
     isCasZone2Above: true,
+    impactFactor: 13.9,
     keywords: ["神经谱海浪模式", "物理嵌入神经网络", "方向波谱", "零样本迁移", "可微数值模式", "地球系统模式"],
     keywordsEn: ["Neural spectral wave model", "Physics-embedded neural network", "Directional wave spectrum", "Zero-shot transfer", "Differentiable numerical model", "Earth system model"],
     abstract: "海面海浪模拟对理解地球气候与海洋环境至关重要，但通过求解方向波谱的数值海浪模式在气候应用中计算代价过高；而纯数据驱动的深度学习方法难以刻画高维海浪物理过程，且无法泛化到训练域之外。为弥合这一鸿沟，我们提出物理-人工智能混合框架——神经谱海浪模式（NeuralSWM）：将可微数值求解器嵌入模式以刻画普适的波能传播，同时用神经网络学习复杂的能量源汇项，从而高效模拟完整的方向波谱。该模式展现出真正的零样本迁移能力：仅在风浪主导的半封闭南海训练，即可模拟涌浪主导的东热带太平洋以及高风速、长风区的南印度洋的海浪动力过程。经卫星高度计验证，NeuralSWM 以传统模式极小部分的计算成本保持了约 96% 的精度。该架构将物理规律与数据驱动效率无缝融合，为把显式海浪动力过程纳入全球地球系统模式提供了可扩展的基础。",
@@ -72,6 +80,33 @@ export const publications: Publication[] = [
           "Schematic of the Neural Spectral Wave Model (NeuralSWM). The model evolves the wave action state N(x, θ, k) under environmental forcings (10-m wind vectors and bathymetry). The Propagation Core recomputes dispersion-derived quantities (including the group velocity cg) and advances the state via conservative transport operators 𝒯. In the Neural Parameterizations, the state and forcings are projected into spectral-dependent feature maps and passed to a point-wise StotNet that infers the total source-term tendency Stot. Time integration combines transport and source updates to obtain the next-step state Nn+1."
       }
     ],
+    newsCoverage: [
+      {
+        title: "海院科研动态（186）公众号",
+        link: "https://mp.weixin.qq.com/s/FFDVIso1cosS-n_Eb5S0MQ",
+      },
+      {
+        title: "海洋知圈报道",
+        link: "https://mp.weixin.qq.com/s/80IWzBMvG2p_Z4A350z3Aw",
+      },
+      {
+        title: "AI海气报道",
+        link: "https://mp.weixin.qq.com/s/L2W7QJb7DCIp__q4kV0c2A",
+      },
+      {
+        title: "ControlRun报道",
+        link: "https://mp.weixin.qq.com/s/OKlrbnL_MmdIUJWZNA9_ww",
+      },
+      {
+        title: "张嘉川的AI星球报道",
+        link: "https://mp.weixin.qq.com/s/7EpGsnSvJvblw57vxLQr5g",
+      },
+      {
+        title: "EarthAi报道",
+        link: "https://mp.weixin.qq.com/s/qTTbGFBAwRXFLpnL6UFNBQ",
+      },
+    ],
+    codeLink: "https://github.com/GaryYang77/Physics-embedded-Neural-Spectral-Wave-Model",
   },
   {
     id: "huang-2026-grl",
