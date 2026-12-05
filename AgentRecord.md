@@ -1,5 +1,18 @@
 # Agent 工作记录
 
+## 2026-12-05：去掉 Science Advances 条目里的冲突标记，修复 Pages 构建
+
+### 说明
+`390d28fe`（1205）与随后的说明提交 `bfbaac61` 推上 `main` 后，Deploy 的 Build 步失败。`tsc` 报 `src/data/publications.ts` 第 43–49 行 `TS1185: Merge conflict marker encountered`。标记来自 stash（`Updated upstream` 为空，`Stashed changes` 写入卷期与一份 DOI）。上次恢复只对齐了「1205」，标记就在该提交里。
+
+### 处理
+删掉冲突标记。保留卷 `12`、期 `48`。DOI 与链接沿用标记外已有的 `10.1126/sciadv.aei3813` 和 `https://www.science.org/doi/10.1126/sciadv.aei3813`，不保留 stash 里重复的 `doi.org` 链接。本地 `npm run build` 已通过。
+
+### 相关文件
+`src/data/publications.ts`、`README.md`
+
+---
+
 ## 2026-12-05：丢掉对「1205」的本地回退，工作区与该提交对齐
 
 ### 说明

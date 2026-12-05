@@ -40,13 +40,8 @@ export const publications: Publication[] = [
     year: 2026,
     title: "Physics-embedded Neural Spectral Wave Model",
     journal: "Science Advances",
-<<<<<<< Updated upstream
-=======
     volume: "12",
     issue: "48",
-    doi: "10.1126/sciadv.aei3813",
-    doiLink: "https://doi.org/10.1126/sciadv.aei3813",
->>>>>>> Stashed changes
     isFirstAuthor: false,
     isCorrespondingAuthor: true,
     doi: "10.1126/sciadv.aei3813",
