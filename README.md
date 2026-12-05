@@ -116,6 +116,8 @@ npm run sync-news   # 写入 src/data/syncedNews.json，再提交即可上线
 > 同日从动态中移除奖助金公示（article/10891）、大创培育名单（article/10543）、年会第四轮通知（article/10575）、观海临风签名链和 2024 年教职工生日会。青年编委指向 [OLAR 高质量发展](https://mp.weixin.qq.com/s/HYDal3DNTqrgERsFQE2bzw)，良师指向 [2025 年表彰仪式](https://mp.weixin.qq.com/s/IU0e7lYDrGlxrcVdy9SMDA)。「深蓝」拔尖班改为短链 [MWhhaC76-nMOPc42D_Qlpg](https://mp.weixin.qq.com/s/MWhhaC76-nMOPc42D_Qlpg)。
 >
 > 2026-11-24 逐条打开新闻外链：49 条里有 19 条打不开。其中 17 条是过期的搜狗签名链（打开为「参数错误」），另外 2 条论文报道返回 404（厦大重点实验室旧页、2018 年 EurekAlert）。短链和学院官网文章可以打开。
+>
+> 2026-12-05 的 NeuralSWM 六篇报道与 *Science Advances* 正式出版信息（DOI `10.1126/sciadv.aei3813`）保留为当前内容。本地曾短暂回退提交「1205」，已恢复，未改这些条目。
 
 ### `students.ts` / `projects.ts` / `dataProducts.ts`
 学生（含课题）、项目（`duration`、`relatedPublicationIds`）、数据产品（`paperId` 内链）与专著下载。最新主持项目含国家自然科学基金海岸带重大研究计划培育项目（2027–2029，粤港澳大湾区营养盐源汇复杂网络与临界动力）及面上项目（2027–2030，南海三维温盐流智能预报-重建中的物理约束与可解释性）。重点研发（海浪—风暴潮）关联 Liu-2024 / Yang-OE-2026 / Yang-SA-2026；广东省面上关联 He-OLAR-2026 与 Huang-GRL-2026。黄南翔为 2026 年入学硕士（原拟保送本科身份已改）。杨光宇、黄南翔、方希泓、孙浩宸的奖项含 MCC2026 海浪奖（全国三等奖）。
