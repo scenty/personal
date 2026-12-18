@@ -1,5 +1,56 @@
 # Agent 工作记录
 
+## 2026-12-18：将工作区更新整合进 GitHub 快照
+
+### 说明
+对比 `C:\Users\scent\WorkingSync\personal` 与 `C:\Users\scent\Documents\GitHub\personal`（HEAD `0efba45e`，与 `origin/main` 同步）。忽略行尾差异后仅 5 个文件不同，均以工作区为准整文件同步：`src/pages/Home.tsx`（去除上方 3 条动态活页、保留下方 5 条活页）、`src/data/syncedNews.json` 与 `scripts/sync-news.mjs`（补 2026-12-10 国自然培育项目新闻）、`AgentRecord.md`、`README.md`（12-15 记录与说明）。
+
+### 验证
+GitHub 副本的 `.github/workflows/deploy.yml`、`node_modules`、`dist` 未动；`npm run build` 通过；`git status` 显示上述 5 个文件已修改，待提交推送。两边内容已再次比对一致。
+
+---
+
+## 2026-12-15：构建复验因云同步占位文件失败
+
+`npm run build` 两次失败：`tsc -b` 通过，Vite 打包读 `node_modules` 时报 `UNKNOWN: unknown error, read`。原因：`node_modules/scheduler/cjs/scheduler.production.js` 等为云同步占位文件（PowerShell 读取提示「云同步提供程序无法执行此操作」）。非代码问题；将 `node_modules` 设为始终保留在本地后重跑构建即可。
+
+---
+
+## 2026-12-15：去除上方 3 条动态活页，仅保留下方 5 条活页
+
+### 处理
+`Home.tsx` 删除 `StudentsCarousel` 与「最新动态」之间那整块跳转到 `/#/news` 的 3 条活页；下方 5 条活页（白底）保留。清理未再使用的 `ArrowRight` 导入。
+
+### 相关文件
+`src/pages/Home.tsx`、`README.md`
+
+---
+
+## 2026-12-15：首页下方「最新动态」改为活页风格并显示 5 条
+
+### 处理
+1. `Home.tsx` 下方「最新动态」区块保留原 `bg-white dark:bg-background` 背景（与学生团队渐变底色区分），整体样式改为上方「动态活页」同款：叠纸、活页孔、虚线装订线、米色纸面
+2. 列表展示 `latestNews` 全部 5 条（原列表即 5 条），每条独立可点击（站内 `Link` / 外链新窗口），标题 hover 变主色
+
+### 相关文件
+`src/pages/Home.tsx`、`README.md`
+
+---
+
+## 2026-12-15：补充国自然非集中申报培育项目获批新闻
+
+### 说明
+`https://mp.weixin.qq.com/s/e_jeKI-YMycLsLaNUFOf3Q`（海科院新闻 | 我院获批国自然非集中申报重大重点等多个项目，2026-12-10，中山大学海洋科学）未被同步抓到。原文提到卢文芳获批重大研究计划培育项目（直接经费 60 万元）。
+
+### 处理
+1. 写入 `syncedNews.json` 与 `scripts/sync-news.mjs` 的 `SEED_NEWS`，置顶，`type: award`
+2. 自动同步结果与种子按链接/标题去重，种子优先
+
+### 相关文件
+`src/data/syncedNews.json`、`scripts/sync-news.mjs`、`README.md`
+
+---
+
 ## 2026-12-05：去掉 Science Advances 条目里的冲突标记，修复 Pages 构建
 
 ### 说明

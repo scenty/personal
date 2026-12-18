@@ -75,7 +75,7 @@ personal/
 
 | 路由 | 页面文件 | 说明 |
 |------|----------|------|
-| `/#/` | `Home.tsx` | 简介（读 profile）、教育/任职、统计、轮播、学生团队后的动态活页、动态预览、快捷入口 |
+| `/#/` | `Home.tsx` | 简介（读 profile）、教育/任职、统计、轮播、学生团队后活页风格最新动态（5 条，白底）、快捷入口 |
 | `/#/publications` | `Publications.tsx` | 论文列表（中英） |
 | `/#/publications/:id` | `PublicationDetail.tsx` | 详情；复制引用 / BibTeX |
 | `/#/students` | `Students.tsx` | 学生团队 |
@@ -110,6 +110,8 @@ npm run sync-news   # 写入 src/data/syncedNews.json，再提交即可上线
 > 搜狗解出的签名链可能随时间失效。重要稿件的稳定短链请写入 `scripts/sync-news.mjs` 的 `SEED_NEWS`（与同标题自动结果去重，种子优先）。首页动态只展示按时间排序后的前 5 条。
 >
 > 2026-11-18 已种子化两条最新动态：[厦大物海系友返校报告](https://mp.weixin.qq.com/s/UdE7cuXNsmcYHuXzID23cg)（2026-11-06）、[17 家全重 AI 赋能海洋观探测倡议／代表工业产品适应性全重上台](https://mp.weixin.qq.com/s/sugqKIyqSBOnRv_8rRCsYw)（2026-11-18）。
+>
+> 2026-12-15 补种 [海科院新闻 | 我院获批国自然非集中申报重大重点等多个项目](https://mp.weixin.qq.com/s/e_jeKI-YMycLsLaNUFOf3Q)（2026-12-10，含卢文芳获批重大研究计划培育项目）。
 >
 > 2026-11-24 新增 [珠海市人工智能海洋学重点实验室获批](https://mp.weixin.qq.com/s/0Qk67UgwgrJs6ROsOPu2RA)（海洋知圈，2026-11-23，卢文芳任副主任）。海洋知圈海浪智能模式稿的搜狗签名链已换成短链 [H6et6892yKizVcq7bR-TRw](https://mp.weixin.qq.com/s/H6et6892yKizVcq7bR-TRw)（发布日由 2026-08-26 更正为 2026-08-23）。首页学生团队下方增加动态活页，整页跳转到 `/#/news`。
 >

@@ -311,6 +311,19 @@ async function fetchSogouWechatNews() {
 
 const SEED_NEWS = [
   {
+    id: 'wx-nsfc-major-coastal-20261210',
+    title: '海科院新闻 | 我院获批国自然非集中申报重大重点等多个项目',
+    titleEn: 'SMS News | School approved for multiple NSFC major and key projects',
+    date: '2026-12-10',
+    link: 'https://mp.weixin.qq.com/s/e_jeKI-YMycLsLaNUFOf3Q',
+    source: '中山大学海洋科学',
+    sourceEn: 'SYSU Marine Sciences (WeChat)',
+    type: 'award',
+    channel: 'wechat',
+    snippet:
+      '2026年度国家自然科学基金非集中申报期结果公布，学院获批五项重大重点等项目。卢文芳副教授获批重大研究计划培育项目《粤港澳大湾区营养盐源汇宿命的复杂网络提取及临界动力研究》，直接经费60万元。',
+  },
+  {
     id: 'wx-sciadv-college-186-20261202',
     title:
       '海院科研动态（186）| Science Advances：我院研究团队在物理嵌入智能模型研究领域取得新突破',
